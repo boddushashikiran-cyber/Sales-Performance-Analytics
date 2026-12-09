@@ -1,39 +1,65 @@
-# Sales Performance Analytics Dashboard 2025
+# Sales Performance Analysis 📊
 
-A business intelligence project that analyses sales, profit, customer trends and regional performance.
+An exploratory data analysis project focused on understanding sales performance, identifying business trends, and generating actionable insights through data visualization.
 
-**Live dashboard:** `https://<your-username>.github.io/<repo-name>/`
+## 📌 Overview
 
-## What it does
-- **Interactive dashboard** with KPIs, revenue trends, profit margins and regional sales performance (web version in `docs/`, Power BI version in `powerbi/`).
-- **SQL** (`sql/`) cleans, joins and aggregates data from three business tables (orders, customers, products): removes duplicates and invalid rows, standardises text, and uses window functions for month-over-month growth.
-- **Python (Pandas)** (`pipeline.py`) automates monthly reporting: it runs the SQL, aggregates results, and writes an Excel report plus the dashboard's data, replacing repetitive manual analysis.
+Sales data contains valuable information about business performance, customer purchasing patterns, and revenue trends.
 
-## Tech stack
-SQL (SQLite syntax) · Python (Pandas) · Power BI · Chart.js · GitHub Actions / Pages
+This project analyzes sales data to identify key performance indicators (KPIs), evaluate product and regional performance, and uncover patterns that can support better business decisions.
 
-## Project structure
-```
-data/        source CSVs (sample data) + cleaned sales_clean.csv
-sql/         01_clean_join.sql, 02_kpi_queries.sql
-pipeline.py  monthly reporting automation
-generate_data.py  creates sample data
-reports/     generated monthly Excel reports
-docs/        web dashboard (deployed with GitHub Pages)
-powerbi/     Power BI setup guide and DAX measures
-.github/workflows/monthly-report.yml  auto-runs the report monthly
-```
+## ✨ Key Features
 
-## Run locally
-```bash
-pip install -r requirements.txt
-python generate_data.py            # optional: regenerate sample data
-python pipeline.py                 # or: python pipeline.py --month 2025-06
-python -m http.server -d docs 8000 # open http://localhost:8000
-```
+- **Revenue Analysis:** Evaluate overall sales and revenue performance.
+- **Product Performance:** Identify top-performing and low-performing products.
+- **Regional Analysis:** Compare sales performance across different regions.
+- **Time-Based Trends:** Analyze monthly and seasonal sales patterns.
+- **Customer Insights:** Understand purchasing behaviour and contribution to sales.
+- **Data Visualization:** Present findings through charts and interactive dashboards.
+- **Business Insights:** Derive actionable recommendations from the analysis.
 
-## Deploy
-1. Push to GitHub. 2. **Settings > Pages > Deploy from branch > `main` / `/docs`**. 3. Your dashboard goes live in about a minute.
+## 🛠️ Tech Stack
 
-## Key results (sample data)
-~3,960 clean orders, ₹30.5 L revenue, 26.9% profit margin, with a Q4 seasonal lift.
+- **Programming:** Python
+- **Data Analysis:** Pandas, NumPy
+- **Visualization:** Matplotlib, Seaborn
+- **Dashboard:** Power BI / Excel (as applicable)
+
+## 📈 Key Objectives
+
+- Understand overall business sales performance.
+- Identify revenue trends and growth opportunities.
+- Analyze product and regional contributions.
+- Discover patterns in customer purchasing behaviour.
+- Support data-driven business decisions.
+
+## 🔍 Analysis Workflow
+
+1. Data collection and loading.
+2. Data cleaning and preprocessing.
+3. Exploratory Data Analysis (EDA).
+4. KPI calculation and performance evaluation.
+5. Data visualization and trend identification.
+6. Business insights and recommendations.
+
+## 💡 Business Value
+
+The analysis helps transform raw sales records into meaningful business insights, enabling better evaluation of product performance, revenue trends, and potential areas for improvement.
+
+## 🚀 Future Improvements
+
+- Develop an interactive sales analytics dashboard.
+- Integrate real-time sales data.
+- Implement sales forecasting using machine learning.
+- Add customer segmentation and retention analysis.
+- Automate periodic business performance reports.
+
+## 👨‍💻 Author
+
+**Kiran**  
+B.Tech – Mathematics & Computing  
+National Institute of Technology, Warangal
+
+---
+
+*Turning sales data into actionable business insights.*
